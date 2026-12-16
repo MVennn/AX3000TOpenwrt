@@ -1,5 +1,5 @@
 # 凭据与安全须知
-> 占位符语义（`<REDACTED-…>` / `<REPLACE-…>` / `<YOUR-…>`）与豁免统一见跨仓文档 `F:/Project/docs/PLACEHOLDERS.md`（在本仓库外，故意不写成仓内相对链接）。
+> 占位符语义（`<REDACTED-…>` / `<REPLACE-…>` / `<YOUR-…>`）与豁免统一见跨仓文档 `~/.dsh/docs/project-shared/PLACEHOLDERS.md`（在本仓库外，故意不写成仓内相对链接）。
 
 
 > **一句话**：这套脚本需要哪些凭据、分别从哪里读、换设备时怎么轮换 ——
